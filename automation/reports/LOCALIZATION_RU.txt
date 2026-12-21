@@ -1,0 +1,14 @@
+Bug ID: LOCALIZATION_RU
+Status: FAILED
+Application: My Moldcell
+Package: md.moldcell.selfservice
+Language: Russian
+
+Expected:
+Correct localization for selected language.
+
+Actual:
+Expected language prompt is missing; Expected Continue button is missing
+
+Screenshot: D:\Testing_MyMoldcell\automation\reports\screenshots\LOCALIZATION_RU.png
+Timestamp: 2026-12-21T02:54:08.228Z

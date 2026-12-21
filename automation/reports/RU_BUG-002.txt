@@ -1,0 +1,49 @@
+Bug ID: RU_BUG-002
+Title: Romanian text remains on language selection screen after selecting Russian
+Severity: Medium
+Priority: Medium
+Status: FAILED
+
+APPLICATION INFORMATION:
+Application: My Moldcell
+Package: md.moldcell.selfservice
+Selected language: Russian
+Screen: Language selection
+
+PRECONDITIONS:
+1. My Moldcell application is launched.
+2. Language selection screen is displayed.
+
+STEPS TO REPRODUCE:
+1. Open My Moldcell.
+2. Select "Русский" on the language selection screen.
+3. Observe the welcome text.
+4. Observe the Continue button.
+
+EXPECTED RESULT:
+1. Welcome text should be displayed in Russian.
+2. Continue button should be displayed as "Продолжить".
+
+ACTUAL RESULT:
+Welcome text remains in Romanian:
+"Acum e și mai simplu să-ți administrezi contul!
+Selectează limba."
+
+Continue button remains in Romanian:
+"Continuă"
+
+ADDITIONAL INFORMATION:
+After tapping the Romanian Continue button,
+the Login screen is displayed in Russian.
+
+This indicates that the language selection is applied
+to the Login screen, but not correctly applied
+to the welcome text and Continue button.
+
+AUTOMATION:
+Test: Russian localization check
+Result: FAILED
+
+EVIDENCE:
+Screenshot: D:\Testing_MyMoldcell\automation\reports\screenshots\RU_BUG-002.png
+Timestamp: 2026-12-21T03:55:38.773Z
